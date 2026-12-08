@@ -1,0 +1,2 @@
+total_cells,passed_qc,filtered_out,pass_rate_pct,median_lib_size,median_detected_genes,median_mito_pct
+600,537,63,89.5,1623,555,2.7
