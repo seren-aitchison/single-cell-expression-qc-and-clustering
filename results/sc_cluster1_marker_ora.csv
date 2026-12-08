@@ -1,0 +1,5 @@
+pathway_set,pathway_size,overlap_markers,expected_overlap,enrichment_ratio,p_value,fdr
+Pathway_Signal_Cascade,40,7,0.5,14,4.938e-8,1.975e-7
+Pathway_Cell_Cycle_Module,40,6,0.5,12,1.942e-6,3.884e-6
+Pathway_Metabolic_Core,45,1,0.56,1.78,0.4414,0.5885
+Pathway_Background_Control,50,0,0.62,0,1,1

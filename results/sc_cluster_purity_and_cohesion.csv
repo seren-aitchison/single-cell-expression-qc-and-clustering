@@ -1,0 +1,5 @@
+cluster,n_cells,dominant_population,purity,mean_intra_dist,mean_separation_margin
+Cluster_1,140,Pop_A,0.993,5.492,-0.895
+Cluster_2,145,Pop_B,0.959,5.198,-0.703
+Cluster_3,132,Pop_C,0.985,5.179,-0.833
+Cluster_4,120,Pop_D,0.992,5.288,-1.359

@@ -1,0 +1,5 @@
+cluster,n_cells,mean_prog_a,sd_prog_a,mean_prog_b,sd_prog_b
+Cluster_1,140,1.7789,0.2658,1.8887,0.2933
+Cluster_2,145,1.9231,0.2741,1.8049,0.2754
+Cluster_3,132,1.8133,0.2955,1.7989,0.2631
+Cluster_4,120,2.0028,0.2948,1.8953,0.2771
