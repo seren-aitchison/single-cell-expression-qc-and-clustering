@@ -1,5 +1,7 @@
 # Single-Cell Expression QC, HVG Selection & Clustering in R
 
+[![Reproduce pipeline](https://github.com/seren-aitchison/single-cell-expression-qc-and-clustering/actions/workflows/reproduce.yml/badge.svg)](https://github.com/seren-aitchison/single-cell-expression-qc-and-clustering/actions/workflows/reproduce.yml)
+
 Reproducible R workflow modeling **single-cell transcriptomic quality control**, **CP10k log-normalization**, **excess-variance highly variable gene (`HVG`) selection**, **principal component clustering**, **cluster marker detection**, **resolution (`WSS`) sweeps**, **gene-program scoring**, **cluster purity/cohesion checks**, and **marker over-representation analysis**.
 
 ## Scientific Focus & Key Takeaways
